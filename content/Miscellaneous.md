@@ -260,8 +260,15 @@ goto :loop
 - Navigate to `HKEY_LOCAL_MACHINE\OFFLINE_SOFTWARE\Microsoft\Windows NT\CurrentVersion`
 	- Check the following registry entries:\
 	  `CurrentBuild`\
+    *google "Windows CurrentBuild" to determine the Windows version installed*\
+    `DisplayVersion`\
+    *google "Windows DisplayVersion" to determine the Windows version installed*\
 	  `EditionID`\
-	  `ProductName`
+    *Core, Home, Pro, Enterprise, etc..*\
+	  `ProductName`\
+    *sometimes this lies if the OS was upgraded, i.e. a Windows 11 install could say Windows 10*\
+    `RegisteredOwner`\
+    *this could tell you the Microsoft Account that owns the Windows license*
 
 # Windows 10 ESU (Extended Security Updates)
 ## Check Enrolled Status
